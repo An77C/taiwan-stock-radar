@@ -1,0 +1,27 @@
+[project]
+name = "taiwan-stock-radar"
+version = "0.1.0"
+description = "台股前瞻訊號雷達 MVP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "httpx>=0.27.0",
+    "pydantic-settings>=2.4.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.40.0"]
+
+[project.scripts]
+radar-daily = "src.jobs.daily_after_market:main"
+
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

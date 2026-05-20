@@ -1,0 +1,68 @@
+{
+  "trade_date": "2026-05-19",
+  "min_signal_score": 75,
+  "base_min_signal_score": 75,
+  "enabled_signal_types": {
+    "蓄勢突破候選": true,
+    "族群補漲候選": true,
+    "轉弱預警": true
+  },
+  "adjustments": [
+    {
+      "reason": "各類訊號表現中性，維持預設門檻"
+    }
+  ],
+  "data_qa": {
+    "trade_date": "2026-05-19",
+    "universe_size": 257,
+    "symbols_with_trade_date": 117,
+    "symbols_missing_trade_date": 140,
+    "missing_symbols_sample": [
+      "1259",
+      "1268",
+      "1593",
+      "2640",
+      "2718",
+      "2719",
+      "2724",
+      "2726",
+      "2729",
+      "2732",
+      "2734",
+      "2736",
+      "2740",
+      "2743",
+      "2745"
+    ],
+    "coverage_ratio": 0.4553,
+    "status": "low_coverage"
+  },
+  "validation_summary": {
+    "signal_date": "2026-05-18",
+    "validation_date": "2026-05-19",
+    "total": 13,
+    "confirmed": 2,
+    "invalidated": 0,
+    "pending": 11,
+    "avg_return_1d": -0.002291076923076924,
+    "by_type": {
+      "族群補漲候選": {
+        "total": 4,
+        "confirmed": 1,
+        "invalidated": 0,
+        "pending": 3,
+        "hit_rate": 0.25,
+        "avg_return_1d": -0.017473000000000002
+      },
+      "轉弱預警": {
+        "total": 9,
+        "confirmed": 1,
+        "invalidated": 0,
+        "pending": 8,
+        "hit_rate": 0.1111,
+        "avg_return_1d": 0.004456444444444444
+      }
+    }
+  },
+  "updated_at": "2026-05-19T14:53:49"
+}
